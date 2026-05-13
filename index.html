@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Isra'a Abu Zaid - Lecturer & PhD Researcher in Computer Science, AI, and Educational Data Mining at The University of Jordan." />
+<meta name="author" content="Isra'a Abu Zaid" />
+<meta name="keywords" content="Isra'a Abu Zaid, Computer Science, Artificial Intelligence, Educational Data Mining, Requirements Engineering, University of Jordan, Software Developer, Lecturer" />
+<meta property="og:title" content="Isra'a Abu Zaid - CS Researcher & Lecturer" />
+<meta property="og:description" content="PhD Researcher | Lecturer | Software Developer | AI & Educational Data Mining" />
+<meta property="og:type" content="website" />
+<title>Isra'a Abu Zaid - CS Researcher & Lecturer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23e040fb'/%3E%3Ctext x='50' y='66' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold' font-size='48'%3EI%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon">I</span>
+      <span class="logo-text">
+        <span class="logo-name" data-en="Isra'a Abu Zaid" data-ar="إسراء أبو زيد">Isra'a Abu Zaid</span>
+        <span class="logo-role" data-en="Researcher & Lecturer" data-ar="باحثة ومحاضرة">Researcher & Lecturer</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-en="About" data-ar="نبذة">About</a>
+      <a href="#education" data-en="Education" data-ar="التعليم">Education</a>
+      <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+      <a href="#publications" data-en="Publications" data-ar="الأبحاث">Publications</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a>
+    </nav>
+
+    <div class="nav-controls">
+      <button class="ctrl-btn" id="langToggle" aria-label="Toggle language" title="Switch Language">
+        <i class="fa-solid fa-language"></i>
+        <span id="langLabel">AR</span>
+      </button>
+      <button class="ctrl-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="ctrl-btn menu-btn" id="menuBtn" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-pattern"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        <span data-en="Open to Research Collaboration" data-ar="مستعدة للتعاون البحثي">Open to Research Collaboration</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span data-en="Hi, I'm" data-ar="مرحبًا، أنا">Hi, I'm</span>
+        <span class="gradient-text" data-en="Isra'a Abu Zaid" data-ar="إسراء أبو زيد">Isra'a Abu Zaid</span>
+      </h1>
+
+      <h2 class="hero-subtitle">
+        <span id="typeTarget"></span><span class="cursor">|</span>
+      </h2>
+
+      <p class="hero-bio" data-en="Second-year PhD student in Computer Science at The University of Jordan with a 3.96 GPA. Lecturer in Computer Information Systems and Software Developer with 13+ years of experience. Passionate about AI, Educational Data Mining, and Requirements Engineering." data-ar="طالبة دكتوراه في السنة الثانية في علوم الحاسوب بجامعة الأردن بمعدل 3.96. محاضرة في نظم المعلومات الحاسوبية ومطورة برمجيات بخبرة تزيد عن 13 عامًا. شغوفة بالذكاء الاصطناعي والتنقيب في البيانات التعليمية وهندسة المتطلبات.">
+        Second-year PhD student in Computer Science at The University of Jordan with a 3.96 GPA. Lecturer in Computer Information Systems and Software Developer with 13+ years of experience. Passionate about AI, Educational Data Mining, and Requirements Engineering.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span data-en="Get in Touch" data-ar="تواصلي معي">Get in Touch</span>
+        </a>
+        <a href="#publications" class="btn btn-outline">
+          <i class="fa-solid fa-book-open"></i>
+          <span data-en="View Research" data-ar="عرض الأبحاث">View Research</span>
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/esra-abuzaid/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:e.abuzaid@ju.edu.jo" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/Esra1988" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar-placeholder">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="bgGrad" cx="50%" cy="40%" r="75%">
+                <stop offset="0%" stop-color="#e040fb"/>
+                <stop offset="55%" stop-color="#7c3aed"/>
+                <stop offset="100%" stop-color="#1e1b4b"/>
+              </radialGradient>
+              <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f472b6"/>
+                <stop offset="100%" stop-color="#818cf8"/>
+              </linearGradient>
+            </defs>
+            <circle cx="200" cy="200" r="200" fill="url(#bgGrad)"/>
+            <!-- Data nodes constellation -->
+            <g filter="url(#glow)">
+              <circle cx="200" cy="120" r="6" fill="#f472b6" opacity="0.9">
+                <animate attributeName="r" values="6;8;6" dur="3s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="120" cy="180" r="5" fill="#818cf8" opacity="0.8">
+                <animate attributeName="r" values="5;7;5" dur="2.5s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="280" cy="180" r="5" fill="#34d399" opacity="0.8">
+                <animate attributeName="r" values="5;7;5" dur="2.8s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="150" cy="260" r="4" fill="#fbbf24" opacity="0.7">
+                <animate attributeName="r" values="4;6;4" dur="3.2s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="250" cy="260" r="4" fill="#60a5fa" opacity="0.7">
+                <animate attributeName="r" values="4;6;4" dur="2.2s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="200" cy="200" r="10" fill="#e040fb" opacity="0.9">
+                <animate attributeName="r" values="10;13;10" dur="4s" repeatCount="indefinite"/>
+              </circle>
+            </g>
+            <!-- Connections -->
+            <g stroke="url(#accentGrad)" stroke-opacity="0.3" stroke-width="1.5">
+              <line x1="200" y1="120" x2="200" y2="200"/>
+              <line x1="120" y1="180" x2="200" y2="200"/>
+              <line x1="280" y1="180" x2="200" y2="200"/>
+              <line x1="150" y1="260" x2="200" y2="200"/>
+              <line x1="250" y1="260" x2="200" y2="200"/>
+              <line x1="120" y1="180" x2="200" y2="120"/>
+              <line x1="280" y1="180" x2="200" y2="120"/>
+              <line x1="150" y1="260" x2="250" y2="260"/>
+            </g>
+            <!-- Pulses -->
+            <circle r="3" fill="#f472b6" opacity="0.9">
+              <animateMotion dur="3s" repeatCount="indefinite" path="M200,120 L200,200"/>
+              <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3" fill="#818cf8" opacity="0.9">
+              <animateMotion dur="2.5s" repeatCount="indefinite" path="M120,180 L200,200"/>
+              <animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3" fill="#34d399" opacity="0.9">
+              <animateMotion dur="2.8s" repeatCount="indefinite" path="M280,180 L200,200"/>
+              <animate attributeName="opacity" values="0;1;0" dur="2.8s" repeatCount="indefinite"/>
+            </circle>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="4" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <!-- Center icon: graduation cap -->
+            <text x="200" y="210" text-anchor="middle" fill="white" font-size="32" font-family="Arial" opacity="0.9">&#127891;</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-number">13+</span>
+          <span class="stat-label" data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">3.96</span>
+          <span class="stat-label" data-en="PhD GPA" data-ar="معدل الدكتوراه">PhD GPA</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">4+</span>
+          <span class="stat-label" data-en="Publications" data-ar="أبحاث منشورة">Publications</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-user"></i></span>
+      <span data-en="About Me" data-ar="نبذة عني">About Me</span>
+    </h2>
+
+    <div class="about-grid">
+      <div class="about-card about-main">
+        <h3 data-en="Who I Am" data-ar="من أنا">Who I Am</h3>
+        <p data-en="I am Isra'a Asri Ismail Abu Zaid, a passionate lecturer and researcher in Computer Information Systems at The University of Jordan. Currently pursuing my PhD in Computer Science with a GPA of 3.96/4.0, I combine 13+ years of professional software development with academic teaching and cutting-edge research." data-ar="أنا إسراء عصري إسماعيل أبو زيد، محاضرة وباحثة شغوفة في نظم المعلومات الحاسوبية بجامعة الأردن. أتابع حاليًا دراسة الدكتوراه في علوم الحاسوب بمعدل 3.96/4.0، وأجمع بين أكثر من 13 عامًا من تطوير البرمجيات المهني والتدريس الأكاديمي والبحث المتقدم.">
+          I am Isra'a Asri Ismail Abu Zaid, a passionate lecturer and researcher in Computer Information Systems at The University of Jordan. Currently pursuing my PhD in Computer Science with a GPA of 3.96/4.0, I combine 13+ years of professional software development with academic teaching and cutting-edge research.
+        </p>
+        <p data-en="My work bridges the gap between theory and practice — from developing AI-powered university portals to publishing research in top-tier journals. I'm driven by a mission to leverage artificial intelligence for educational innovation and software quality." data-ar="يربط عملي بين النظرية والتطبيق — من تطوير بوابات جامعية مدعومة بالذكاء الاصطناعي إلى نشر الأبحاث في المجلات المرموقة. أسعى لتوظيف الذكاء الاصطناعي في الابتكار التعليمي وجودة البرمجيات.">
+          My work bridges the gap between theory and practice — from developing AI-powered university portals to publishing research in top-tier journals. I'm driven by a mission to leverage artificial intelligence for educational innovation and software quality.
+        </p>
+      </div>
+
+      <div class="about-card about-interests">
+        <h3 data-en="Research Interests" data-ar="الاهتمامات البحثية">Research Interests</h3>
+        <div class="interest-tags">
+          <span class="tag tag-pink" data-en="Artificial Intelligence" data-ar="الذكاء الاصطناعي">Artificial Intelligence</span>
+          <span class="tag tag-purple" data-en="Educational Data Mining" data-ar="التنقيب في البيانات التعليمية">Educational Data Mining</span>
+          <span class="tag tag-blue" data-en="Requirements Engineering" data-ar="هندسة المتطلبات">Requirements Engineering</span>
+          <span class="tag tag-green" data-en="Machine Learning" data-ar="التعلم الآلي">Machine Learning</span>
+          <span class="tag tag-amber" data-en="Student Success Analytics" data-ar="تحليلات نجاح الطلبة">Student Success Analytics</span>
+          <span class="tag tag-rose" data-en="Mobile App Development" data-ar="تطوير تطبيقات الهاتف">Mobile App Development</span>
+        </div>
+      </div>
+
+      <div class="about-card about-languages">
+        <h3 data-en="Languages" data-ar="اللغات">Languages</h3>
+        <div class="lang-list">
+          <div class="lang-item">
+            <span class="lang-name" data-en="Arabic" data-ar="العربية">Arabic</span>
+            <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+            <span class="lang-level" data-en="Native" data-ar="لغة أم">Native</span>
+          </div>
+          <div class="lang-item">
+            <span class="lang-name" data-en="English" data-ar="الإنجليزية">English</span>
+            <div class="lang-bar"><div class="lang-fill" style="width:90%"></div></div>
+            <span class="lang-level" data-en="Excellent" data-ar="ممتاز">Excellent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section class="section section-alt" id="education">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+      <span data-en="Education" data-ar="التعليم">Education</span>
+    </h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-card">
+          <div class="timeline-badge badge-pink" data-en="In Progress" data-ar="قيد الدراسة">In Progress</div>
+          <h3 data-en="PhD in Computer Science" data-ar="دكتوراه في علوم الحاسوب">PhD in Computer Science</h3>
+          <h4 data-en="The University of Jordan, Amman" data-ar="الجامعة الأردنية، عمّان">The University of Jordan, Amman</h4>
+          <p class="timeline-meta">
+            <i class="fa-regular fa-calendar"></i>
+            <span data-en="Second-year PhD student" data-ar="طالبة دكتوراه في السنة الثانية">Second-year PhD student</span>
+          </p>
+          <p class="timeline-detail" data-en="GPA: 3.96 / 4.0 (Excellent)" data-ar="المعدل: 3.96 / 4.0 (ممتاز)">GPA: 3.96 / 4.0 (Excellent)</p>
+          <p class="timeline-detail" data-en="Research: AI, Educational Data Mining, Requirements Engineering" data-ar="الأبحاث: الذكاء الاصطناعي، التنقيب في البيانات التعليمية، هندسة المتطلبات">Research: AI, Educational Data Mining, Requirements Engineering</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-card">
+          <h3 data-en="M.Sc. in Computer Information Systems" data-ar="ماجستير في نظم المعلومات الحاسوبية">M.Sc. in Computer Information Systems</h3>
+          <h4 data-en="The University of Jordan, Amman" data-ar="الجامعة الأردنية، عمّان">The University of Jordan, Amman</h4>
+          <p class="timeline-meta">
+            <i class="fa-regular fa-calendar"></i>
+            <span>2013 - 2015</span>
+          </p>
+          <p class="timeline-detail" data-en="GPA: 3.86 / 4.0 (Excellent)" data-ar="المعدل: 3.86 / 4.0 (ممتاز)">GPA: 3.86 / 4.0 (Excellent)</p>
+          <p class="timeline-detail" data-en="Thesis: &quot;Undergraduate Student Dropout: Analyzing and Identifying the Determinants Based on Educational Data Mining Techniques&quot;" data-ar="الرسالة: &quot;تسرب الطلبة الجامعيين: تحليل وتحديد المحددات بناءً على تقنيات التنقيب في البيانات التعليمية&quot;">Thesis: "Undergraduate Student Dropout: Analyzing and Identifying the Determinants Based on Educational Data Mining Techniques"</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-card">
+          <h3 data-en="B.Sc. in Computer Information Systems" data-ar="بكالوريوس في نظم المعلومات الحاسوبية">B.Sc. in Computer Information Systems</h3>
+          <h4 data-en="Yarmouk University, Irbid" data-ar="جامعة اليرموك، إربد">Yarmouk University, Irbid</h4>
+          <p class="timeline-meta">
+            <i class="fa-regular fa-calendar"></i>
+            <span>2006 - 2010</span>
+          </p>
+          <p class="timeline-detail" data-en="GPA: 84/100 (Excellent)" data-ar="المعدل: 84/100 (ممتاز)">GPA: 84/100 (Excellent)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE SECTION -->
+<section class="section" id="experience">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-briefcase"></i></span>
+      <span data-en="Professional Experience" data-ar="الخبرة المهنية">Professional Experience</span>
+    </h2>
+
+    <div class="experience-grid">
+      <div class="exp-card">
+        <div class="exp-icon"><i class="fa-solid fa-chalkboard-teacher"></i></div>
+        <div class="exp-content">
+          <h3 data-en="Part-time Lecturer" data-ar="محاضرة بدوام جزئي">Part-time Lecturer</h3>
+          <h4 data-en="King Abdullah II School of IT, The University of Jordan" data-ar="كلية الملك عبدالله الثاني لتكنولوجيا المعلومات، الجامعة الأردنية">King Abdullah II School of IT, The University of Jordan</h4>
+          <p class="exp-date"><i class="fa-regular fa-calendar"></i> <span data-en="Feb 2022 - Present" data-ar="شباط 2022 - الحالي">Feb 2022 - Present</span></p>
+          <ul class="exp-list">
+            <li data-en="Delivered courses in Computer Information Systems" data-ar="تدريس مقررات في نظم المعلومات الحاسوبية">Delivered courses in Computer Information Systems</li>
+            <li data-en="Contributed to curriculum development" data-ar="المساهمة في تطوير المناهج الدراسية">Contributed to curriculum development</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-icon"><i class="fa-solid fa-code"></i></div>
+        <div class="exp-content">
+          <h3 data-en="Programmer & Software Developer" data-ar="مبرمجة ومطورة برمجيات">Programmer & Software Developer</h3>
+          <h4 data-en="Information Technology Center, The University of Jordan" data-ar="مركز تكنولوجيا المعلومات، الجامعة الأردنية">Information Technology Center, The University of Jordan</h4>
+          <p class="exp-date"><i class="fa-regular fa-calendar"></i> <span data-en="Dec 2013 - Present (13 years)" data-ar="كانون الأول 2013 - الحالي (13 عامًا)">Dec 2013 - Present (13 years)</span></p>
+          <ul class="exp-list">
+            <li data-en="Developed and maintained software applications" data-ar="تطوير وصيانة التطبيقات البرمجية">Developed and maintained software applications</li>
+            <li data-en="Software Developer for AI-powered Portal for Quality Management in Higher Education" data-ar="مطورة برمجيات لبوابة ذكية مدعومة بالذكاء الاصطناعي لإدارة الجودة في التعليم العالي">Software Developer for AI-powered Portal for Quality Management in Higher Education</li>
+            <li data-en="Contributed to UJ ScholarBot - an AI-powered multilingual chatbot" data-ar="المساهمة في تطوير UJ ScholarBot - روبوت محادثة ذكي متعدد اللغات">Contributed to UJ ScholarBot - an AI-powered multilingual chatbot</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS SECTION -->
+<section class="section section-alt" id="publications">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-book-open"></i></span>
+      <span data-en="Research & Publications" data-ar="الأبحاث والمنشورات">Research & Publications</span>
+    </h2>
+
+    <div class="pub-grid">
+      <!-- Published -->
+      <div class="pub-card pub-published">
+        <div class="pub-badge badge-green" data-en="Published" data-ar="منشور">Published</div>
+        <h3 class="pub-title">MAD-Onto: An Ontology Design for Mobile App Development</h3>
+        <p class="pub-journal"><i class="fa-solid fa-journal-whills"></i> Frontiers in Artificial Intelligence, February 2025</p>
+        <p class="pub-section" data-en="Section: Machine Learning and Artificial Intelligence" data-ar="القسم: التعلم الآلي والذكاء الاصطناعي">Section: Machine Learning and Artificial Intelligence</p>
+        <p class="pub-authors">Bilal Abu-Salih, Marwan Al-Tawil, Ansar Khoury, Dana A. Al-Qudah, <strong>Isra'a Abu Zaid</strong>, Marwa Alabdale, Dima Azar</p>
+      </div>
+
+      <!-- Accepted Conference Papers -->
+      <div class="pub-card pub-accepted">
+        <div class="pub-badge badge-blue" data-en="Conference - Accepted" data-ar="مؤتمر - مقبول">Conference - Accepted</div>
+        <h3 class="pub-title">TGN-IDS: Detecting Lateral Movement with Temporal Graph Neural Networks</h3>
+        <p class="pub-journal"><i class="fa-solid fa-users"></i> ICCIAA 2026 - Track C: Intelligent Solutions for Real-World Challenges</p>
+        <p class="pub-date"><i class="fa-regular fa-calendar"></i> May 13, 2026</p>
+      </div>
+
+      <div class="pub-card pub-accepted">
+        <div class="pub-badge badge-blue" data-en="Conference - Accepted" data-ar="مؤتمر - مقبول">Conference - Accepted</div>
+        <h3 class="pub-title">Uncertainty-Aware Intrusion Detection via Bayesian Transformers with Causal Attack Graph Learning</h3>
+        <p class="pub-journal"><i class="fa-solid fa-users"></i> ICCIAA 2026 - Track A: Machine Learning in Diagnosis & Detection</p>
+        <p class="pub-date"><i class="fa-regular fa-calendar"></i> May 13, 2026</p>
+      </div>
+
+      <!-- Under Review -->
+      <div class="pub-card pub-review">
+        <div class="pub-badge badge-amber" data-en="Under Review" data-ar="قيد المراجعة">Under Review</div>
+        <h3 class="pub-title" data-en="Undergraduate Student Dropout: Analyzing and Identifying Determinants Based on Educational Data Mining Techniques" data-ar="تسرب الطلبة الجامعيين: تحليل وتحديد المحددات بناءً على تقنيات التنقيب في البيانات التعليمية">Undergraduate Student Dropout: Analyzing and Identifying Determinants Based on Educational Data Mining Techniques</h3>
+        <p class="pub-authors"><strong>Isra'a Abu Zaid</strong>, Hamad Alsawalqah, Mohamad Arafah, Yazn Alshamaila</p>
+      </div>
+
+      <div class="pub-card pub-review">
+        <div class="pub-badge badge-amber" data-en="Under Review" data-ar="قيد المراجعة">Under Review</div>
+        <h3 class="pub-title" data-en="AI-Driven Requirements Engineering Framework: Automated Generation, Refinement, and Multi-Dimensional Quality Assessment of Software Requirements" data-ar="إطار هندسة المتطلبات المدعوم بالذكاء الاصطناعي: التوليد الآلي والتحسين والتقييم متعدد الأبعاد لمتطلبات البرمجيات">AI-Driven Requirements Engineering Framework: Automated Generation, Refinement, and Multi-Dimensional Quality Assessment of Software Requirements</h3>
+        <p class="pub-authors"><strong>Isra'a Abu Zaid</strong>, Hamad Alsawalqah, Amjad Hudaib</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="section" id="projects">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-diagram-project"></i></span>
+      <span data-en="Major Projects" data-ar="المشاريع الرئيسية">Major Projects</span>
+    </h2>
+
+    <div class="project-showcase">
+      <div class="project-card featured">
+        <div class="project-header">
+          <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+          <div class="project-badge badge-pink" data-en="Featured Project" data-ar="مشروع مميز">Featured Project</div>
+        </div>
+        <h3 data-en="AI-Powered Portal for Quality Management in Higher Education" data-ar="بوابة ذكية مدعومة بالذكاء الاصطناعي لإدارة الجودة في التعليم العالي">AI-Powered Portal for Quality Management in Higher Education</h3>
+        <h4 data-en="The University of Jordan" data-ar="الجامعة الأردنية">The University of Jordan</h4>
+        <p class="project-role" data-en="Role: Software Developer (Key Personnel)" data-ar="الدور: مطورة برمجيات (كادر رئيسي)">Role: Software Developer (Key Personnel)</p>
+        <p data-en="An innovative smart, AI-powered portal designed to improve academic quality management, strategic planning, and accreditation readiness at The University of Jordan." data-ar="بوابة ذكية مبتكرة مصممة لتحسين إدارة الجودة الأكاديمية والتخطيط الاستراتيجي والاستعداد للاعتماد في الجامعة الأردنية.">An innovative smart, AI-powered portal designed to improve academic quality management, strategic planning, and accreditation readiness at The University of Jordan.</p>
+        <div class="project-highlights">
+          <div class="highlight-item">
+            <i class="fa-solid fa-check-circle"></i>
+            <span data-en="AI-powered quality management portal" data-ar="بوابة إدارة جودة مدعومة بالذكاء الاصطناعي">AI-powered quality management portal</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-check-circle"></i>
+            <span data-en="Integration with registration, HR, and QA systems" data-ar="التكامل مع أنظمة التسجيل والموارد البشرية وضمان الجودة">Integration with registration, HR, and QA systems</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-check-circle"></i>
+            <span data-en="Automated capacity planning features" data-ar="ميزات تخطيط القدرة الآلية">Automated capacity planning features</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-check-circle"></i>
+            <span data-en="UJ ScholarBot - AI-powered multilingual chatbot" data-ar="UJ ScholarBot - روبوت محادثة ذكي متعدد اللغات">UJ ScholarBot - AI-powered multilingual chatbot</span>
+          </div>
+        </div>
+        <div class="project-tags">
+          <span>AI</span>
+          <span>Portal Development</span>
+          <span>System Integration</span>
+          <span>Chatbot</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-cogs"></i></span>
+      <span data-en="Technical Skills" data-ar="المهارات التقنية">Technical Skills</span>
+    </h2>
+
+    <div class="skills-grid">
+      <div class="skill-category">
+        <div class="skill-cat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3 data-en="Programming" data-ar="البرمجة">Programming</h3>
+        <div class="skill-items">
+          <div class="skill-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
+          <div class="skill-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="skill-item"><i class="fa-solid fa-chart-line"></i><span>R</span></div>
+          <div class="skill-item"><i class="fa-solid fa-globe"></i><span>JEE</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon"><i class="fa-solid fa-database"></i></div>
+        <h3 data-en="Database & Data" data-ar="قواعد البيانات والبيانات">Database & Data</h3>
+        <div class="skill-items">
+          <div class="skill-item"><i class="fa-solid fa-database"></i><span>Oracle</span></div>
+          <div class="skill-item"><i class="fa-solid fa-table"></i><span>SQL</span></div>
+          <div class="skill-item"><i class="fa-solid fa-chart-bar"></i><span>Power BI</span></div>
+          <div class="skill-item"><i class="fa-solid fa-brain"></i><span>ML Algorithms</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon"><i class="fa-solid fa-robot"></i></div>
+        <h3 data-en="AI & Research" data-ar="الذكاء الاصطناعي والبحث">AI & Research</h3>
+        <div class="skill-items">
+          <div class="skill-item"><i class="fa-solid fa-brain"></i><span data-en="Machine Learning" data-ar="التعلم الآلي">Machine Learning</span></div>
+          <div class="skill-item"><i class="fa-solid fa-chart-pie"></i><span data-en="Statistical Analysis" data-ar="التحليل الإحصائي">Statistical Analysis</span></div>
+          <div class="skill-item"><i class="fa-solid fa-magnifying-glass-chart"></i><span data-en="Data Mining" data-ar="التنقيب في البيانات">Data Mining</span></div>
+          <div class="skill-item"><i class="fa-solid fa-comments"></i><span data-en="Chatbot Dev" data-ar="تطوير روبوتات المحادثة">Chatbot Dev</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <div class="skill-cat-icon"><i class="fa-solid fa-tools"></i></div>
+        <h3 data-en="Tools & Platforms" data-ar="الأدوات والمنصات">Tools & Platforms</h3>
+        <div class="skill-items">
+          <div class="skill-item"><i class="fa-solid fa-vial"></i><span data-en="Software Testing" data-ar="اختبار البرمجيات">Software Testing</span></div>
+          <div class="skill-item"><i class="fa-solid fa-mobile-screen"></i><span>Android Dev</span></div>
+          <div class="skill-item"><i class="fa-solid fa-laptop"></i><span data-en="E-Learning" data-ar="التعلم الإلكتروني">E-Learning</span></div>
+          <div class="skill-item"><i class="fa-solid fa-puzzle-piece"></i><span>H5P</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS SECTION -->
+<section class="section" id="awards">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-award"></i></span>
+      <span data-en="Honours & Awards" data-ar="الجوائز والتقديرات">Honours & Awards</span>
+    </h2>
+
+    <div class="award-card">
+      <div class="award-icon"><i class="fa-solid fa-certificate"></i></div>
+      <div class="award-content">
+        <h3 data-en="Certificate of Appreciation" data-ar="شهادة تقدير">Certificate of Appreciation</h3>
+        <h4 data-en="The School of Business (AACSB Accredited)" data-ar="كلية الأعمال (معتمدة من AACSB)">The School of Business (AACSB Accredited)</h4>
+        <p data-en="Awarded by Dean Prof. Samer Eid Dahiyat, November 2025. In recognition of valuable contribution in delivering a seminar on &quot;Data Analysis using Python&quot; held by the Department of Management Information Systems." data-ar="مُنحت من عميد الكلية الأستاذ الدكتور سامر عيد دحيات، تشرين الثاني 2025. تقديرًا للمساهمة القيمة في تقديم ندوة حول &quot;تحليل البيانات باستخدام Python&quot; التي نظمها قسم نظم المعلومات الإدارية.">
+          Awarded by Dean Prof. Samer Eid Dahiyat, November 2025. In recognition of valuable contribution in delivering a seminar on "Data Analysis using Python" held by the Department of Management Information Systems.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING SECTION -->
+<section class="section section-alt" id="training">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-certificate"></i></span>
+      <span data-en="Training & Development" data-ar="التدريب والتطوير">Training & Development</span>
+    </h2>
+
+    <div class="training-grid">
+      <div class="training-category">
+        <h3><i class="fa-solid fa-microchip"></i> <span data-en="Technical" data-ar="تقني">Technical</span></h3>
+        <ul class="training-list">
+          <li>Java Enterprise Edition (JEE)</li>
+          <li>Android Development</li>
+          <li>Software Testing</li>
+          <li>Oracle Database</li>
+          <li>ICDL License</li>
+        </ul>
+      </div>
+
+      <div class="training-category">
+        <h3><i class="fa-solid fa-chart-area"></i> <span data-en="Data Science" data-ar="علوم البيانات">Data Science</span></h3>
+        <ul class="training-list">
+          <li>Machine Learning: Python & R</li>
+          <li>Python for Data Science</li>
+          <li>Data Analysis Using Power BI</li>
+          <li>Learn Code in Python</li>
+        </ul>
+      </div>
+
+      <div class="training-category">
+        <h3><i class="fa-solid fa-book-reader"></i> <span data-en="Academic" data-ar="أكاديمي">Academic</span></h3>
+        <ul class="training-list">
+          <li data-en="E-Learning Ecologies (UIUC/Coursera)" data-ar="بيئات التعلم الإلكتروني (UIUC/Coursera)">E-Learning Ecologies (UIUC/Coursera)</li>
+          <li data-en="AI in Higher Education" data-ar="الذكاء الاصطناعي في التعليم العالي">AI in Higher Education</li>
+          <li data-en="Learning & Teaching Strategies" data-ar="استراتيجيات التعلم والتدريس">Learning & Teaching Strategies</li>
+          <li data-en="Interactive Content Using H5P" data-ar="المحتوى التفاعلي باستخدام H5P">Interactive Content Using H5P</li>
+          <li data-en="Intellectual Property in Education" data-ar="الملكية الفكرية في التعليم">Intellectual Property in Education</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="section-title">
+      <span class="section-icon"><i class="fa-solid fa-paper-plane"></i></span>
+      <span data-en="Get in Touch" data-ar="تواصلي معي">Get in Touch</span>
+    </h2>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <i class="fa-solid fa-phone"></i>
+        <h3 data-en="Phone" data-ar="الهاتف">Phone</h3>
+        <a href="tel:+962772883113">+962 772 883 113</a>
+      </div>
+
+      <div class="contact-card">
+        <i class="fa-solid fa-envelope"></i>
+        <h3 data-en="Email" data-ar="البريد الإلكتروني">Email</h3>
+        <a href="mailto:e.abuzaid@ju.edu.jo">e.abuzaid@ju.edu.jo</a>
+      </div>
+
+      <div class="contact-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3 data-en="Location" data-ar="الموقع">Location</h3>
+        <p data-en="The University of Jordan, Amman, Jordan" data-ar="الجامعة الأردنية، عمّان، الأردن">The University of Jordan, Amman, Jordan</p>
+      </div>
+
+      <div class="contact-card">
+        <i class="fa-brands fa-linkedin-in"></i>
+        <h3>LinkedIn</h3>
+        <a href="https://www.linkedin.com/in/esra-abuzaid/" target="_blank" rel="noopener">esra-abuzaid</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-icon">I</span>
+        <span data-en="Isra'a Abu Zaid" data-ar="إسراء أبو زيد">Isra'a Abu Zaid</span>
+      </div>
+      <p class="footer-tagline" data-en="Researcher | Lecturer | Software Developer" data-ar="باحثة | محاضرة | مطورة برمجيات">Researcher | Lecturer | Software Developer</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/esra-abuzaid/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:e.abuzaid@ju.edu.jo"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/Esra1988" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Isra'a Abu Zaid. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
